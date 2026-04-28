@@ -1,9 +1,17 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
+<<<<<<< HEAD
     <style name="Base.Theme.FalahalWrold" parent="Theme.Material3.DayNight.NoActionBar">
+=======
+    <style name="Base.Theme.FalahalTheTea" parent="Theme.Material3.DayNight.NoActionBar">
+>>>>>>> d46e73fbd80fffb9833df0137a1c4aba6a2069a9
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
+<<<<<<< HEAD
     <style name="Theme.FalahalWrold" parent="Base.Theme.FalahalWrold" />
+=======
+    <style name="Theme.FalahalTheTea" parent="Base.Theme.FalahalTheTea" />
+>>>>>>> d46e73fbd80fffb9833df0137a1c4aba6a2069a9
 </resources>

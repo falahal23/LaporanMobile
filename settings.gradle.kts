@@ -22,5 +22,9 @@ dependencyResolutionManagement {
     }
 }
 
+<<<<<<< HEAD
 rootProject.name = "falahal-Wrold"
+=======
+rootProject.name = "Falahal-TheTea"
+>>>>>>> d46e73fbd80fffb9833df0137a1c4aba6a2069a9
 include(":app")

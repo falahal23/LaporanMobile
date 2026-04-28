@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<<<<<<< HEAD
     <!-- PRIMARY -->
     <color name="colorPrimary">#2C4DA7</color>
     <color name="colorPrimaryDark">#1F3A7A</color>
@@ -22,4 +23,15 @@
     <color name="blue_primary">#2C4DA7</color>
     <color name="text_secondary">#757575</color>
     <color name="primary">#2C4DA7</color>
+=======
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#7F56D9</color>
+    <color name="gray">#6B7280</color>
+    <color name="blue_primary">#3D5AFE</color>
+    <color name="google_btn_bg">#F5F5F5</color>
+    <color name="text_secondary">#757575</color>
+    <color name="abu">#000000</color>
+    <color name="grey">#E0E0E0</color>
+>>>>>>> d46e73fbd80fffb9833df0137a1c4aba6a2069a9
 </resources>

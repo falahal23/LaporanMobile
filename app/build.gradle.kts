@@ -3,12 +3,21 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.falahal_wrold"
     compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.falahal_wrold"
         minSdk = 26
+=======
+    namespace = "com.example.falahal_thetea"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.example.falahal_thetea"
+        minSdk = 27
+>>>>>>> d46e73fbd80fffb9833df0137a1c4aba6a2069a9
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
